@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>연말 감사 기프티콘</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Malgun Gothic','Segoe UI',sans-serif;color:#1b1b1b;
+    background:linear-gradient(160deg,#0f5132 0%,#157347 45%,#b02a37 100%);min-height:100vh}
+  .wrap{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+  /* 기프티콘 티저 카드 */
+  .card{width:420px;max-width:95vw;background:#fff;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.35);overflow:hidden}
+  .top{background:#b02a37;color:#fff;text-align:center;padding:26px 20px 18px}
+  .top .emoji{font-size:40px}
+  .top h1{font-size:21px;margin:8px 0 2px}
+  .top p{font-size:13px;opacity:.9;margin:0}
+  .body{padding:26px 28px 30px;text-align:center}
+  .gift{font-size:60px;margin:6px 0 10px}
+  .body h2{font-size:18px;margin:0 0 6px}
+  .body .desc{font-size:13px;color:#555;line-height:1.6;margin:0 0 20px}
+  .amt{display:inline-block;background:#fff4e5;color:#b02a37;font-weight:700;font-size:15px;padding:6px 16px;border-radius:20px;margin-bottom:18px}
+  .btn{display:block;width:100%;background:#157347;color:#fff;border:none;border-radius:10px;
+    padding:14px;font-size:16px;font-weight:700;cursor:pointer}
+  .btn:hover{background:#0f5132}
+  .note{font-size:11px;color:#999;margin-top:14px;line-height:1.5}
+  /* 교육(경고) 화면 */
+  .warn{display:none;width:640px;max-width:95vw;background:#fff;border-radius:16px;
+    box-shadow:0 10px 40px rgba(0,0,0,.35);border-top:7px solid #b02a37;padding:36px 40px}
+  .warn .ic{font-size:46px;text-align:center}
+  .warn h2{text-align:center;color:#b02a37;font-size:24px;margin:8px 0 2px}
+  .warn .en{text-align:center;color:#b02a37;font-size:15px;font-weight:600;margin:0 0 20px}
+  .warn p{font-size:14px;line-height:1.75;margin:10px 0}
+  .warn .ok{background:#e6f4ea;border:1px solid #b7dfc2;color:#1e7e34;padding:11px 14px;font-size:13px;border-radius:6px;margin:16px 0}
+  .warn h3{font-size:14px;margin:18px 0 6px}
+  .warn ul{font-size:13px;color:#444;line-height:1.85;padding-left:20px;margin:6px 0}
+  .warn .org{margin-top:22px;font-size:13px;color:#555}
+  .warn hr{border:none;border-top:1px solid #eee;margin:18px 0}
+  .warn .cbtn{display:block;width:100%;background:#157347;color:#fff;border:none;border-radius:10px;padding:13px;font-size:15px;cursor:pointer;margin-top:22px}
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- 기프티콘 티저 -->
+  <div class="card" id="teaser">
+    <div class="top">
+      <div class="emoji">🎄🎁</div>
+      <h1>연말 감사 기프티콘 도착</h1>
+      <p>서연이화 어번 임직원 여러분께</p>
+    </div>
+    <div class="body">
+      <div class="gift">☕</div>
+      <h2>스타벅스 e-기프티콘이 발급되었습니다</h2>
+      <div class="desc">한 해 동안 수고하신 임직원분들께<br>작은 감사의 마음을 전합니다.</div>
+      <div class="amt">🎁 스타벅스 아메리카노 2잔 세트</div>
+      <button class="btn" id="claimBtn" type="button">기프티콘 받기 →</button>
+      <div class="note">※ 선착순 소진 시 조기 마감될 수 있습니다. 오늘 중으로 수령해 주세요.</div>
+    </div>
+  </div>
+
+  <!-- 교육(경고) 화면 -->
+  <div class="warn" id="warnBox">
+    <div class="ic">🎄⚠️</div>
+    <h2>모의 피싱 훈련입니다</h2>
+    <div class="en">This was a Phishing Simulation</div>
+
+    <p><b>[한국어]</b> 방금 <b>모의 피싱 메일</b>의 '연말 기프티콘' 링크를 클릭하셨습니다. 이것이 <b>실제 공격이었다면</b> 악성코드 감염이나 계정 탈취로 이어질 수 있었습니다. 연말·명절 시즌에는 <b>경품·기프티콘·택배 사칭</b> 피싱이 급증합니다.</p>
+    <p><b>[English]</b> You just clicked a link in a <b>simulated phishing</b> email disguised as a year-end gift voucher. If this had been a <b>real attack</b>, it could have led to malware or account compromise. Gift-card and parcel scams spike during the holiday season.</p>
+
+    <div class="ok">✅ 안심하세요 — 수집된 개인정보는 <b>전혀 없습니다.</b> 링크 클릭 여부만 훈련용으로 기록됩니다. &nbsp;/&nbsp; Don't worry — <b>no personal data was collected.</b> Only the click was logged for training.</div>
+
+    <hr>
+    <h3>이런 점을 의심하세요 / How to spot it:</h3>
+    <ul>
+      <li>예상치 못한 <b>공짜 선물·경품·기프티콘</b>은 일단 의심 / Be suspicious of unexpected free gifts or vouchers</li>
+      <li>'선착순', '오늘까지', '조기 마감' 같은 <b>조급함 유발</b> 문구 주의 / Watch for urgency: "limited", "today only"</li>
+      <li>링크에 마우스를 올려 <b>실제 주소(URL)</b>가 회사/정식 도메인인지 확인 / Hover to check the real URL</li>
+      <li>발신자 주소가 <b>진짜 사내 주소</b>인지, 사칭인지 확인 / Verify the sender is genuinely internal</li>
+      <li>조금이라도 의심되면 누르지 말고 <b>정보보안팀에 문의</b> / When in doubt, contact IT/Security</li>
+    </ul>
+
+    <p class="org">문의 / Contact: <b>서연이화 어번 정보보안팀 · Seoyon E-HWA Auburn Information Security</b></p>
+
+    <button class="cbtn" id="okBtn" type="button">확인했습니다 / OK</button>
+  </div>
+</div>
+
+<script>
+  // ===== 설정 =====
+  var LOG_URL = "https://script.google.com/macros/s/AKfycbz8TglVF90sIF0OeyOun2OyQdTCHmw4c1hhiHDd4GhMECsPSyPeQyxtjV6QQMJYWB0F/exec";
+  // ================
+  var u = new URLSearchParams(location.search).get("u") || "unknown";
+
+  function log(event, extra){
+    try{
+      var img = new Image();
+      img.src = LOG_URL + "?event=" + encodeURIComponent(event)
+        + "&u=" + encodeURIComponent(u)
+        + "&extra=" + encodeURIComponent(extra||"")
+        + "&ua=" + encodeURIComponent(navigator.userAgent)
+        + "&t=" + Date.now();
+    }catch(e){}
+  }
+
+  // 링크 클릭해서 페이지 열람 = 1차 반응
+  log("클릭");
+
+  // '기프티콘 받기' 누름 = 더 깊이 속음 → 교육 화면 표시 (개인정보 입력 없음)
+  document.getElementById("claimBtn").addEventListener("click", function(){
+    log("수령클릭");
+    document.getElementById("teaser").classList.add("hide");
+    document.getElementById("warnBox").style.display = "block";
+    window.scrollTo(0,0);
+  });
+
+  document.getElementById("okBtn").addEventListener("click", function(){
+    document.getElementById("okBtn").textContent = "교육에 참여해 주셔서 감사합니다 · Thank you";
+    document.getElementById("okBtn").disabled = true;
+  });
+</script>
+</body>
+</html>
